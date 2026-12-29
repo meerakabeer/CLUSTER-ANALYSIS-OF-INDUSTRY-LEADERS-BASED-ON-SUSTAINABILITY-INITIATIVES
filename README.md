@@ -32,7 +32,7 @@ The analysis focuses on five industries: Energy, Automobiles, Technology, Consum
 
 The dataset contains ESG scores, total return indices, market capitalisation, dividend yields, industry classification codes, exchange rates and risk-free rates.
 
-**Data source:** https://doi.org/10.17632/x9m7bdncps.1
+**Data source:** https://data.mendeley.com/datasets/x9m7bdncps/1
 
 ## Methodology
 
