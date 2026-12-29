@@ -1,0 +1,2 @@
+# CLUSTER-ANALYSIS-OF-INDUSTRY-LEADERS-BASED-ON-SUSTAINABILITY-INITIATIVES
+An ESG analytics project using Python and unsupervised machine learning to cluster 2,302 companies across five industries (2010–2023). Applies K-means, Hierarchical Clustering, GMM and PCA to identify sustainability leaders, assess ESG maturity, uncover performance gaps and deliver data-driven insights through interactive visualisations.
